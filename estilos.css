@@ -15,9 +15,16 @@
 }
 
 body {
-    line-height: 1.6;
-    color: var(--dark);
-    background-color: var(--light);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    /* 100% del alto de la hoja */
+    margin: 0;
+}
+
+main,
+.contenido-principal {
+    flex: 1;
 }
 
 /* --- Navegación --- */
@@ -292,4 +299,94 @@ footer {
     /* Justo debajo de tu header */
     z-index: 99;
     transition: all 0.3s ease;
+}
+
+/* --- Estructura del Carrusel --- */
+.informacion {
+    margin-top: 75px;
+    /* Ajuste para que no quede detrás del header */
+    padding: 0;
+    width: 100%;
+}
+
+.carousel-inner {
+    height: 50vh;
+    /* Media hoja de alto */
+    width: 100vw;
+    /* Toda la hoja a lo ancho */
+}
+
+.carousel-item,
+.carousel-item img {
+    height: 50vh;
+    width: 100%;
+}
+
+.carousel-item img {
+    object-fit: cover;
+    object-position: center;
+}
+
+.derecho {
+    background-color: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    width: 100%;
+    margin-top: auto;
+}
+
+/* Estilos de section sobre_nosotros  */
+.section.sobre_nosotros {
+    flex: 1;
+    padding: 60px 0;
+}
+
+/* --- Estilos de la sección --- */
+.sobre_nosotros h2 {
+    color: var(--primary);
+    font-weight: bold;
+    position: relative;
+    display: inline-block;
+}
+
+/* Una rayita decorativa debajo del título */
+.sobre_nosotros h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: var(--primary);
+    margin-top: 10px;
+    border-radius: 2px;
+}
+
+.sobre_nosotros ul li {
+    font-size: 1.1rem;
+    color: var(--dark);
+}
+
+/* Ajuste específico para la sección sobre nosotros */
+.sobre_nosotros img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    /* Le da profundidad */
+}
+
+/* Espaciado de la sección */
+.sobre_nosotros {
+    padding: 80px 0;
+}
+
+.derecho {
+    background-color: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: auto;
+
 }
